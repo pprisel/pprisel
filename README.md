@@ -1,6 +1,6 @@
 # Hi, I'm Priscila Prisel ✦
 
-**AI growth hacker, Claude expert and keynote speaker. I build AI teams that work while I sleep.**
+**AI marketing and growth executive and keynote speaker. I build AI teams that work while I sleep.**
 
 I run marketing for five events and technology brands with nearly 30 AI agents I built myself. I'm not a developer. I'm a marketer who learned to ship systems, and this GitHub is where I show how they work, including what broke.
 
